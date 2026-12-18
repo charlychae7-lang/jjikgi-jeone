@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>찍기 전에</title>
+<meta name="description" content="광명시 재개발·재건축 구역의 지금 상황과 서류 점검, 분담금 계산, 질문지, 기한을 쉬운 말로 확인하는 길잡이">
+<meta name="theme-color" content="#13262e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&display=swap">
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="install.css">
+</head>
+<body>
+<div id="bar"><div class="in"><a href="#/" class="brand"><img src="icon-192.png" alt="" width="30" height="30">찍기 전에</a><button type="button" id="bigt" aria-pressed="false">글씨 크게</button><a href="#/manual" data-n="manual">사용법</a></div></div>
+<main><noscript><p style="padding:20px">이 앱은 자바스크립트를 켜야 쓸 수 있습니다.</p></noscript></main>
+<nav id="nav" aria-label="주 메뉴">
+ <a href="#/" data-n=""><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4M9 15l2 2 4-4"/></svg>오늘</a>
+ <a href="#/steps" data-n="steps"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4v16M6 6h.01M6 12h.01M6 18h.01M11 6h8M11 12h8M11 18h8"/></svg>절차</a>
+ <a href="#/prob" data-n="prob"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 16H3zM12 10v4M12 17h.01"/></svg>문제</a>
+ <a href="#/calc" data-n="calc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5zM8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg>내 돈</a>
+ <a href="#/docs" data-n="docs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 13l2.5 2.5L16 11"/></svg>서류함</a>
+ <a href="#/install" data-n="install"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10v20H7zM12 7v7M9 11.5l3 3 3-3M11 18.5h2"/></svg>앱 설치</a>
+</nav>
+<div id="toast" role="status" hidden></div>
+<pre id="sheet" aria-hidden="true"></pre>
+<script src="data-zones.js"></script>
+<script src="data-guide.js"></script>
+<script src="data-book.js"></script>
+<script src="data-risk.js"></script>
+<script src="data-flow.js"></script>
+<script src="data-cmap.js"></script>
+<script src="data-manual.js"></script>
+<script src="app.js"></script>
+<script src="install.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+/* ---------- 홈 화면에 앱 추가 ---------- */
+.install-bar{position:fixed;left:10px;right:10px;margin:0 auto;max-width:520px;z-index:30;display:flex;align-items:center;gap:10px;padding:12px;border-radius:18px;background:#1c3640;color:#fff;box-shadow:0 12px 30px rgba(19,38,46,.4)}
+.install-bar[hidden]{display:none}
+.install-bar img{width:44px;height:44px;border-radius:12px;background:#fff;flex:none}
+.install-bar .txt{flex:1;min-width:0;line-height:1.35}
+.install-bar b{display:block;font-size:15px}
+.install-bar b span{display:inline-block;margin-left:4px;padding:1px 7px;border-radius:6px;background:#b4412b;color:#fff;font-size:12px;white-space:nowrap}
+.install-bar small{display:block;font-size:12.5px;color:#c4d6db}
+.install-bar button{border:0;font:inherit;cursor:pointer;flex:none}
+.install-bar .go{min-height:44px;padding:0 14px;border-radius:12px;background:#ffffff;color:#1c3640;font-weight:700}
+.install-bar .x{width:36px;height:44px;background:none;color:#c4d6db;font-size:24px}
+body.has-install main{padding-bottom:180px}
+@media (max-width:380px){.install-bar{gap:7px;padding:10px}.install-bar img,.install-bar b span,.install-bar small{display:none}}
+.install-help{width:min(92vw,420px);padding:22px;border:0;border-radius:18px;background:#fff;color:#1d2733}
+.install-help::backdrop{background:rgba(10,20,30,.7)}
+.install-help h3{margin:0 0 10px}
+.install-help li{margin:8px 0;line-height:1.6}
+.install-help button{width:100%;min-height:48px;margin-top:12px;border:0;border-radius:10px;background:#1c3640;color:#fff;font-weight:700;font-size:16px}
+
